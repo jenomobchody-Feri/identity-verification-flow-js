@@ -1,0 +1,26 @@
+{
+  "name": "identity-verification-flow-js",
+  "version": "0.1.0",
+  "description": "The usual identity verification journey (document, selfie, liveness, face match, screening) as a tested state machine with retries and manual review.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "onboarding-fsm": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ekyc",
+    "kyc",
+    "onboarding",
+    "state-machine",
+    "identity-verification",
+    "liveness",
+    "workflow"
+  ],
+  "license": "MIT"
+}
